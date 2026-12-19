@@ -200,6 +200,7 @@ footer p{margin:0 0 8px;max-width:840px}
 .mnote a{color:inherit}
 .d3 .mfilt button,.d3 .mtools .seg{background:color-mix(in srgb,var(--card) 90%,transparent)}
 .mlink{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--shu);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.mlink.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .mlink:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
 
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -606,8 +607,8 @@ nav a.on{background:var(--ai);color:#fff}
 
 <section class="band mapb" id="map"><div class="in">
  <h2>Map of every place</h2>
- <p class="sub">Every hotel, local spot, gallery, bar, Softer Volumes pick and thing to do on this page, pinned by street address. Tap a pin for its name and a link that opens it in Google Maps. Drag to move, pinch or use + and − to zoom. The same places are saved as our own Google map, which you can open in the Google Maps app.</p>
- <div class="mtools"><div class="seg" role="group" aria-label="City"><button data-city="0" aria-pressed="true">Tokyo</button><button data-city="1" aria-pressed="false">Kyoto</button></div><a class="mlink" href="https://www.google.com/maps/d/viewer?mid=1QQnfekTOOVn5KihndXEF4dqs_spI5Eg" target="_blank" rel="noopener">Open our map in Google Maps</a></div>
+ <p class="sub">Every hotel, local spot, gallery, bar, Softer Volumes pick and thing to do on this page, pinned by street address. Tap a pin for its name and a link that opens it in Google Maps. Drag to move, pinch or use + and − to zoom. The same places are saved as our Google Maps list, &ldquo;Japan April 2027.&rdquo; Open it on your phone and tap Follow, and every place shows up in your own Google Maps app, ready for directions on the trip.</p>
+ <div class="mtools"><div class="seg" role="group" aria-label="City"><button data-city="0" aria-pressed="true">Tokyo</button><button data-city="1" aria-pressed="false">Kyoto</button></div><a class="mlink" href="https://maps.app.goo.gl/TCrhU1f6HwB7vfep9" target="_blank" rel="noopener">Open our Google Maps list</a><a class="mlink alt" href="https://www.google.com/maps/d/viewer?mid=1QQnfekTOOVn5KihndXEF4dqs_spI5Eg" target="_blank" rel="noopener">Open the full map</a></div>
  <div class="mfilt" id="mfilt" role="group" aria-label="Show sections"></div>
  <div class="mapwrap">
   <svg id="msvg" role="application" aria-label="Map of the places on this page. Pins are buttons; choose one for details."><g id="mbase"></g><g id="mpins"></g></svg>
